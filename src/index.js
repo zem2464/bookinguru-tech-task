@@ -1,5 +1,5 @@
 const express = require('express');
-const citiesRouter = require('./routes/cities');
+const citiesRouter = require('./routes/cities.js');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
